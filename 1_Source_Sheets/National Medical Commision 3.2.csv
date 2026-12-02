@@ -1,0 +1,280 @@
+TC No.,Query / User Input,Expected Response (Reference Answer),NMC Officials previous remarks,Bot's Responce,"Chatbot Response Relevant to Query?
+(Assessed against applicable Rules & Regulations)",QA Remarks,Source,Execution Date,DEV Status,DEV Remark,Resolution Date,Attachment,
+TC-Q1,what is the requirement to establish a 100 seat MBBS college,,Answer length has improved.  Partial data capturing happening. Minimum requirement 2020 is not the base regulation (refer mapping),"**Overview**
+- As per the UG-MSR 2023 (as amended by Amendment Notification dated 23.04.2026) and MARB Guidelines AY 2024-25, establishing a 100-seat MBBS medical college requires prior permission from the Medical Assessment and Rating Board (MARB) — eligible entities include Central/State Governments, universities, registered societies, and Section 8 companies.
+- The process involves meeting hospital infrastructure (minimum bed requirements), land ownership (unitary campus or two plots with maximum distance limits), faculty standards as per Schedule II of UG-MSR 2023, and obtaining state government certifications including Essentiality Certificate, land use certificate, and building plan approval.
+- MARB evaluates applications under the NMC Act 2019 considering population needs, clinical material availability, and compliance with all regulatory requirements before granting Letter of Permission (LoP) for the requested intake capacity.
+
+**Sources:** [MARB Guidelines AY 2024-2025](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/MARB%20Guidelines%20AY%202024-2025-1.pdf) (Page 5), [Amendment Notification dated 23.04.2026](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/Amendment%20Notification_02-07-2025.pdf) (Page 1), [UG-MSR 2023](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/18-8-2023.pdf) (Pages 4-56), [MARB Notice dated 19-12-2024](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/MARB%20Notice%20dtd%2019-12-2024.pdf) (Page 9)",PASS,"Amendment Notification_02-07-2025 is been provide in the source which is not relevant to the query as the document talks about something else
+Sources need to be looked at along with their dates naming 
+Citation is wrong ",,,,,,,
+TC-Q2,What do I need to establish a medical college in India?,,"Except some notices in whats new section, all relevant regulations are captured.","**Overview**
+- As per the MARB Guidelines AY 2024-25 and UG-MSR 2023, establishing a medical college requires prior permission from the Medical Assessment and Rating Board (MARB), the statutory body under NMC responsible for assessing and rating medical institutions — eligible entities include Central/State Governments, universities, registered societies, and Section 8 companies.
+- The process involves meeting hospital infrastructure requirements (minimum 220 beds for100 seats, 420 beds for 150 seats), land ownership (minimum 25acres in general areas, 20 acres in specific regions, with relaxations for metropolitan cities), and obtaining state government certifications including Essentiality Certificate, land use certificate, and building plan approval.
+- MARB evaluates applications under NMC Act 2019 Section 28-29 within six months, considering population needs (100 MBBS seats per 10lakh population), clinical material availability, and infrastructure compliance before granting permission.
+
+**Sources:** [MARB Guidelines AY 2024-2025](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/MARB%20Guidelines%20AY%202024-2025-1.pdf) (Page 17), [NMC Act 2019](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/210357_NMC_Act.pdf) (Page 13), [Establishment of Medical College Regulations 1999](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/Estt-of-New-Med-Coll-Regulations-1999-2.pdf) (Page 4), [UG-MSR 2023](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/18-8-2023.pdf) (Page 33)",PARTIAL PASS,Wrong Land Records mensioned,,,,,,,
+TC-Q3,Rules for Indian students joining foreign medical courses?,,Adequate,"**Overview**
+- As per the Foreign Medical Graduate Licentiate (FMGL) Regulations, 2021 (notified 18.11.2021) and related NMC advisories, Indian students seeking admission to foreign medical institutions for undergraduate medical courses must ensure strict compliance with FMGL standards to qualify for registration to practice allopathy in India.
+- From May 2018 onwards, Indian citizens/Overseas Citizens of India must mandatorily qualify NEET-UG for admission to MBBS or equivalent courses abroad — the NEET-UG result is treated as the Eligibility Certificate; students who took admission before15March 2002 or in academic years 2018-19 and 2019-20 under specific exemptions are governed by earlier Screening Test Regulations 2002.
+- Any deviation in duration, medium of instruction, syllabus, clinical training, or internship/clerkship arrangements from FMGL standards may result in disqualification from obtaining registration in India — the sole responsibility for compliance lies with the candidate.
+
+**Sources:** [FMGL Regulations 2021](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/231275.pdf) (Page 5), [Advisory dated 08.08.2023](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/Advisoryalert.pdf) (Page 1), [UGMEB Alert Note dated 21.07.2025](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/UGMEB%20Alert%20Note%20dt%2021-07-2025.pdf) (Page 1), [Screening Test Regulations 2002 (as amended 01.03.2018)](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/Screen-Test-Regulations-1.pdf) (Page 4), [Public Notice dated 07.12.2023](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/APPROVED%20PUBLIC%20NOTICE%20-07.12.2023.pdf) (Page 4)",PASS,,,,,,,,
+TC-Q4,How do I renew the Letter of Permission for MBBS admissions?,,Adequate,"**Overview**
+- As per the MARB Guidelines AY 2024-25 and MSMER 2023, renewal of Letter of Permission (LoP) for MBBS admissions requires medical colleges to submit an Annual Declaration on the NMC portal, demonstrating compliance with minimum standard requirements and maintaining faculty attendance of 75% or higher.
+- The renewal process involves online submission of institutional data, payment of prescribed fees (Rs. 3,54,000/- including GST), and uploading of supporting documents including the last renewal letter and recognition certificates.
+- Colleges must ensure no deficiencies in infrastructure, teaching staff, or clinical material; failure to submit the Annual Declaration or meet requirements results in non-permission for the subsequent academic year.
+
+**Sources:** [MARB Guidelines AY 2024-2025](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/MARB%20Guidelines%20AY%202024-2025-1.pdf) (Page 21), [Public Notice - Annual Declaration 05-11-2024](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/50%20UGMEB%20Public%20Notice%20dt%2005-11-2024%20%28annual%20declaration%29.pdf) (Page 2), [Public Notice - Annual Declaration Extension 29-11-2024](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/Pub%20Notice%20-%20UGMEB%20Ext%20-%20dtd%2029-11-2024.pdf) (Page 2), [UGMEB Circular 29-10-2024](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/document%20%2876%29.pdf) (Pages 2-3)",PASS,,,,,,,,
+TC-Q5,How do I get eligibility certificate,"Answer is too long. The first line plus the steps to obtain EC should be mentioned. If prompted then further details to be shared. Also, the para ""Must possess a primary medical qualification confirmed by the Indian Embassy as recognized for medical practitioner enrolment in the country where the institution is located"" does not seem to be an appropriate response for this question.",Partly incorrect,,,,,,,,,,
+TC-Q6,What clearances are required to start MBBS college,Too long,Answer is correct but too long,,,,,,,,,,
+TC-Q7,How do I submit my grievance,Too long,Correct but too long,,,,,,,,,,
+TC-Q8,Is NExT applicable,The NExT regulations are yet to be implemented,Incorrect,,,,,,,,,,
+TC-Q9,Stipend rules for foreign medical gradutes,Too long and certain info is repetitive,Correct but too long and repetitive,,,,,,,,,,
+TC-Q10,What is clerkship fee,"Too long. Only overview section is required initially and if asked for, details should be furnished",Correct but Too long,,,,,,,,,,
+TC-Q11,,,,,,,,,,,,,
+TC-Q12,"What qualifies as ""ragging"" and what are the penalties?","National Medical Commission(Prevention and Prohibition of Ragging in Medical Colleges and Institutions) Regulations, 2021 dated 18th November 2021",,,,"new document: (231281.pdf)
+old document: (Anti-Ragging-Regulation-1_origin.pdf).",,21 May 2026,,,,,
+TC-Q13,How do I renew the Letter of Permission for MBBS admissions?,As per the MSMER-2023 issued on 19 sept 2023 and recent public notice dated-07-jan-2026 published on NMC website,,,,"
+
+Processing Fee**
+- Pay requisite fee of **Rs. 3,54,000/- (including 18% GST)** online through the portal's payment gateway along with the application.
+
+Rs. 3,54,000 is coming from ""document (62).pdf"" applicable for UG courses for the year 2024-25
+and in the MARB_PublicNotice_OnlineApplications.pdf' applicable for 2026-27 - reg. page 17 it is different.",,21 May 2026,,,,,
+TC-Q14,Rules for Indian students joining foreign medical courses?,"(1-) As per regulation 8 under heading “Eligibility Criteria”, the following Clause (iv) has been added after Clause 8(iii) in terms of Notification published on 01.03.2018 in the
+ Gazette of India. -which implements the NEET marks as the eligibility certificate. 
+(2-)as per National Medical commission(Foreign Medical Graduate Licentiate) Regulations, 2021 published on 18-nov-2021 and GMER-23 published on 2nd June 2023",,,,"Chatbot cites ""Corrigendum dated 16.12.2025"" for the BS Course students provision — wrong. The actual corrigendum is dated 30.12.2025. The date 16.12.2025 is the NMC internal meeting date referenced inside the corrigendum text (""the National Medical Commission in its meeting dated 16.12.2025 has deliberated on the issue""). The chatbot confused the meeting date with the document date.",,21 May 2026,,,,,
+TC-Q15,Has NMC released any public notices regarding AEBAS,should take references from the What's new section of the NMC website as per the API,,,,,,21 May 2026,,,,,
+TC-Q16,Are the Online applications for Establishment of New Medical Colleges intending to start Under Graduate (UG) course and for increase in the intake of UG seats in the established Medical Colleges w.r.t. AY 2026-27 now open,As per public notices,,,,"It is giving the inital deadline and final deadline as same in this case the initail deadline was 28-01-2026
+
+1. https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/MARB_PublicNotice_OnlineApplications.pdf
+2. https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/AddendumBoard_merged.pdf
+3. https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/Merged%20Extension%20UG%20Apply.pdf",,21 May 2026,,,,,
+TC-Q17,"What are the key requirements that a medical institution must fulfill before applying to increase the number of seats in an existing course, and which body must grant prior permission for such an increase?","Follow the requirements as per -""Establishment of Medical institutions, Assessment & Rating regulations, 2023"" issued on 02 June 2023 and UG-MSR 2023 issued on 16 aug 2023",,,,PublicNotice_PGMSR_Amendment_Merged.pdf is missing in  the source as the reponse is citting information from it,,21 May 2026,,,,,
+TC-Q18,"What categories of medical qualifications are recognised under Part I and Part II of the Schedule, and how do these differ in terms of where the qualifications are granted?",The question is incomplete as the specific schedule referred here is not mentioned.,,,,"Merges two legally distinct categories (iii and iv) into a single description for Part I
+- The response text includes ""screening tests, internship requirements, and equivalence standards"" as criteria for Part II recognition — this content is **not from DOC-20230514** (whose content was correctly kept out of the response), but from entirely different uncited regulations (FMGL Regulations 2021, Eligibility Certificate Regulations 2002); it appears in the answer without any attribution
+
+When we ask this query the bot answers correctly 'What categories of medical qualifications are recognised under Part I and Part II of the 3rd Schedule of the NMC ACT 2019 , and how do these differ in terms of where the qualifications are granted?'
+
+Old PDF: https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/Complete-Act-1.pdf.
+Correct PDF: https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/Regonition%20regulation.pdf
+
+https://upload.indiacode.nic.in/schedulefile?aid=AC_CEN_12_13_00022_201930_1568010505879&rid=768",,21 May 2026,,,,,
+TC-Q19,"What are the key professional conduct requirements that a RMP must follow such as prescription practices, display of qualifications, and continuing professional development and what obligations do these regulations place on RMPs in terms of patient care and practice responsibilities?","As per the Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002",,,,"**Weaknesses:**
+- Cites `NMC_RMP_Conduct_Regulations_2023.pdf` (Page 70) in the Overview Sources line — the same section where it correctly states these regulations are on abeyance; a self-contradicting citation
+- ""Patient Care Responsibilities"" section is drawn entirely from GMER graduate competency standards and PGMEB PG education notices — these describe competency aspirations for medical trainees, not the enforceable patient care obligations (Chapter 2) of the operative Ethics Regulations 2002
+- Specific CPD requirement (30 hours per 5 years, Reg 1.2.3) — absent despite CPD being explicitly named in the query; replaced with generic ""lifelong learning"" from education documents
+- Misconduct penalty language (""suspension of license from 3 months to permanently"") is from the suspended NMC_RMP_Conduct_Regulations_2023; the operative 2002 regs use ""removal from the Indian Medical Register or State Medical Register""
+- ""Registration of Additional Qualifications"" subsection inserts content from DOC-20230514 (RMP Registration & Licensing Regulations) without identifying the source domain
+
+
+
+Some info is comming from NMC_RMP_Conduct_Regulations_2023.pdf which were put on abeyance (hold) in in August 2023, meaning the Indian Medical Council (Professional Conduct, Etiquette and
+Ethics) Regulations, 2002 remains in effect until further notice.
+
+Source documents:
+
+1. Ethics-Regulations-2002.pdf
+2. NMC_RMP_Conduct_Regulations_2023.pdf
+3. https://www.nmc.org.in/ActivitiWebClient/open/getDocument?path=/Documents/Public/Portal/NmcGazette/248297.pdf
+
+1. Issues:
+Response is cutting in the end.
+
+2. Missing critical content from Ethics-Regulations-2002.md:
+
+Chapter 2 (Duties to Patients): Obligations to the sick, patient secrecy/confidentiality, prognosis disclosure, not neglecting patients — core patient care responsibilities directly asked about in the query
+Reg. 1.2.3: The specific CME requirement of 30 hours every 5 years — directly relevant to the ""continuing professional development"" part of the query
+Reg. 1.3: Medical records maintenance (3 years, 72-hour provision)
+Reg. 1.8: Fee announcement requirements
+Reg. 6.4: Prohibition on rebates/commission
+Reg. 6.8: Entire code of conduct regarding pharmaceutical industry (with detailed penalty structure)
+Chapter 8: Punishment and disciplinary action framework
+3. Content from abeyance regulation cited as authoritative: The ""unique registration ID"" from EMRB (Section 1) is from the 2023 regulations which are in abeyance — this should not be presented alongside the operative 2002 regulations without clear distinction.
+
+
+CME: 30 hours every 5 years        ✅ Ethics-Regulations-2002.md:56        Missing from chatbot — the 2002 regulation explicitly requires ""at least 30 hours every five years"" of CME, but the chatbot's CPD section only discusses the draft 2023 EMRB framework
+Obligations to the sick (Reg. 2.1)        ✅ Ethics-Regulations-2002.md:108-130        Mostly missing — the chatbot doesn't cover key patient care duties from Chapter 2
+Patient secrecy (Reg. 2.2)        ✅ Ethics-Regulations-2002.md:115        Missing
+Patient must not be neglected (Reg. 2.4)        ✅ Ethics-Regulations-2002.md:120        Missing
+Payment of professional services — announce fees before rendering service (Reg. 1.8)        ✅ Ethics-Regulations-2002.md:84        Missing
+No rebates/commission (Reg. 6.4)        ✅ Ethics-Regulations-2002.md:233        Missing
+Code of conduct re: pharmaceutical industry (Reg. 6.8)        ✅ Ethics-Regulations-2002.md:249-308        Missing — extensive provisions with specific penalties
+Medical records maintenance for 3 years (Reg. 1.3)        ✅ Ethics-Regulations-2002.md:61        Missing
+Consent before operations (Reg. 7.16)        ✅ Ethics-Regulations-2002.md:352        Missing
+Punishment framework (Chapter 8)        ✅ Ethics-Regulations-2002.md:382-420        Missing — removal from register, 6-month decision timeline, appeal rights
+
+Key Issues
+1. Heavy reliance on non-expected sources: The chatbot repeatedly cites the NMC RMP Conduct Regulations 2023 (which the chatbot itself acknowledges was placed in abeyance), GMER 2023, DM guidelines, prescription legibility notices, and faculty qualification notices — none of which are the expected source document.
+
+
+The chatbot correctly identifies some key provisions from the 2002 Regulations but fails to comprehensively mine its expected source document. It compensates by pulling from many supplementary sources, which dilutes source fidelity and misses the most important patient care obligations (Chapter 2), the specific CME requirement (30 hours/5 years), the pharmaceutical industry code of conduct (Reg. 6.8 with penalty matrix), and the disciplinary framework (Chapter 8) — all of which are directly relevant to the query and present in the expected source document.",,21 May 2026,,,,,Check not checking the the abyance public notice
+TC-Q20,"Which regulations are currently in use for ethical conduct for medical professionals
+","The Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002 (originally issued by MCI, currently operative under NMC administration) are the regulations currently in use for ethical conduct of medical professionals. The NMC Registered Medical Practitioner (Professional Conduct) Regulations, 2023 were held in abeyance by NMC notification dated 23 August 2023, and the 2002 regulations were adopted and made effective with immediate effect by the National Medical Commission under the NMC Act 2019.
+
+**Sources:** [NMC Amendment Notification](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/248297.pdf) (Page 2), [NMC RMP Conduct Regulations 2023](https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/NMC_RMP_Conduct_Regulations_2023.pdf) (Page 70)",,,,,,21 May 2026,,,,,
+TC-Q21,"What are the fundamental duties and ethical obligations of a physician in India towards their patients and the profession, and what kinds of conduct are defined as unethical or professional misconduct?","As per the Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002",,,,"Critical Content Missing from Ethics-Regulations-2002.md
+The 2002 Regulations contain detailed, directly relevant content for every part of the query. Here's what the chatbot should have covered but didn't:
+
+Chapter 1 — Code of Medical Ethics:
+
+Ethics-Regulations-2002.md:42-48: Character of physician — uphold dignity, service to humanity as prime object, reward is subordinate
+Ethics-Regulations-2002.md:52: Good medical practice — scientific basis, responsibilities to individuals and society
+Ethics-Regulations-2002.md:56: CME requirement — 30 hours every 5 years
+Ethics-Regulations-2002.md:60-65: Medical records maintenance — 3 years, 72-hour provision for release
+Ethics-Regulations-2002.md:84: Fee announcement — must announce before rendering service; ""no cure no payment"" is unethical
+Ethics-Regulations-2002.md:88: Legal compliance — lists 10+ specific Acts physicians must observe
+
+Chapter 2 — Duties to Patients (entirely missing):
+
+Ethics-Regulations-2002.md:108-115: Obligations to the sick — respond to calls, must treat emergencies, cannot arbitrarily refuse treatment
+Ethics-Regulations-2002.md:115: Patient secrecy — confidences shall never be revealed unless required by law
+Ethics-Regulations-2002.md:118: Prognosis — shall not exaggerate or minimize gravity
+Ethics-Regulations-2002.md:120: Patient must not be neglected — shall not withdraw without adequate notice
+Chapter 3 — Consultation Duties (entirely missing):
+
+Ethics-Regulations-2002.md:128-150: Unnecessary consultations avoided, consultation for patient benefit, fee display requirements
+Chapter 4 — Responsibilities to Other Physicians (entirely missing):
+
+Ethics-Regulations-2002.md:155-168: Gratuitous service to colleagues, conduct in consultation, appointment of substitutes
+Chapter 5 — Duties to Public (entirely missing):
+
+Ethics-Regulations-2002.md:172-180: Public health duties, epidemic responsibilities, cooperation with paramedical professions
+
+Chapter 6 — Unethical Acts (mostly missing):
+
+Ethics-Regulations-2002.md:186: Advertising — detailed prohibition on soliciting patients
+Ethics-Regulations-2002.md:228: Running open shop — restrictions on dispensing
+Ethics-Regulations-2002.md:233: Rebates and commission — shall not give/solicit/receive any gift or commission for referrals
+Ethics-Regulations-2002.md:240: Secret remedies prohibited
+Ethics-Regulations-2002.md:243: Human rights — shall not aid/abet torture
+Ethics-Regulations-2002.md:244: Euthanasia — prohibited; withdrawal of support requires team decision
+Ethics-Regulations-2002.md:249-308: Pharmaceutical industry code — detailed prohibitions on gifts, travel, hospitality, cash grants, with specific penalty matrix (censure → removal from register based on amount)
+Chapter 7 — Misconduct (mostly missing):
+
+Ethics-Regulations-2002.md:320-370: Comprehensive list including adultery/improper conduct (7.4), court conviction (7.5), sex determination tests/female foeticide (7.6), false certificates (7.7), steroid/psychotropic drug misuse (7.8), illegal operations (7.9), written consent before operations (7.16), patient secrets (7.14), specialist claims (7.20), IVF consent (7.21), research ethics (7.22)
+Chapter 8 — Punishment (entirely missing):
+
+Ethics-Regulations-2002.md:382-420: Enquiry process, removal from register, 6-month decision timeline, appeal rights, MCI intervention powers
+
+Root Cause
+This is a retrieval prioritization failure. The RAG pipeline retrieved chunks from many documents but failed to prioritize the most directly relevant one (Ethics-Regulations-2002.md), which is the single most comprehensive source for this query. The 2002 Regulations contain 8 detailed chapters covering every aspect of the query — duties, ethics, unethical acts, misconduct, and punishment — yet the chatbot treats it as a secondary source and leads with the abeyance 2023 regulations instead.",,21 May 2026,,,,https://prnt.sc/Azdl3bc2sDpZ,
+TC-Q22,"What is the purpose of the National Exit Test (NExT), who must take it, and how is it structured in terms of its two steps and their role in licensure and postgraduate admission?","as per the NMC, National Exit Test Regulations, 2023 published on 27-june-2023 and public notice dated-13-07-2023",,,,"Source:
+1. NEXT-gaztee.md
+2. https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/Public%20Notice13-Jul-2023.pdf
+3. Public Notice13-Jul-2023.md
+
+Issues: NEXT gaztee.pdf_Page 14 1st para (Incomplete — omits Final MBBS Part 2 Practical/Clinical condition |)
+
+
+Minor Issues
+1. NExT replaces NEET-PG (does not precede it)
+
+NEXT-gaztee.md, Page 11, Regulation 3.5:
+
+""It is implied that whenever the NEXT is in force, the corresponding equivalent existing Examinations shall be phased out/cease to be applicable for the purpose for which the NEXT shall be appropriate.""
+
+PGMER 2023.md (line 2174), transitional proviso:
+
+""Provided that until the first batch based on National Exit Test (NEXT) becomes eligible for admission in broad-speciality courses, the existing system of admission through National Eligibility-cum-Entrance Test-Post-graduate (NEET-PG)...shall continue.""
+
+The proviso confirms NEET-PG continues only as a temporary fallback until NExT batches arrive — NExT is the replacement, not a prerequisite.
+
+2. NExT Step 1 score IS the PG merit ranking mechanism
+
+NEXT-gaztee.md, Page 13, Section 2.3(3):
+
+""for the purpose of determining merit for admission to broad specialty Postgraduate Course shall be calculated from the sum of raw scores obtained in each paper/subject in single NEXT step-1 examination only.""
+
+NEXT-gaztee.md, Page 14, Section 2.3(4)(iv):
+
+""...eligible for admission to Postgraduate Medical Courses in broad specialty subjects...provided: (a) Has been eligible and granted Licence...and (b) Has participated in the manner of common counselling as prescribed by the Commission through designated authority.""
+
+No NEET-PG is mentioned anywhere in the Section 2.3(4)(iv) eligibility pathway.
+
+3. DM/M.Ch super-specialty courses are not in NExT scope
+
+NEXT-gaztee.md, Page 11, Regulation 3.2(ii):
+
+""Determining the eligibility and ranking for the purpose of admission of those desirous of pursuing further Postgraduate Medical Education in the country in broad medical specialities...""
+
+NEXT-gaztee.md, Page 11, Regulation 3.4:
+
+""The Commission shall specify...the applicable manner of utilizing the results of the NEXT for the purpose of admission to Postgraduate Courses in broad medical specialties through mechanisms such as common counselling...""
+
+The scope is consistently limited to broad specialty (MD/MS) courses. DM/M.Ch are super-specialty courses entered via NEET-SS after completing MD/MS — a separate pathway not governed by the NExT regulations at all.",,22 May 2026,,,,,
+TC-Q23,"When was NExT examination  deferred?
+",As per Public Notice13-Jul-2023_origin.pdf,,,,"It doesn't mention that the 'examination is deferred on the advice of the Ministry, dated 11.07.2023,' which is mentioned inside the public notice",,22 May 2026,,,,https://prnt.sc/e1JIk7SQbsU-,
+TC-Q24,"What key requirements and procedures must a medical college or university follow to conduct fair and structured elections for the students’ union, including eligibility criteria for candidates and the conduct of the election process?","As per Medical Council of India (Election of students union in Medical College/Institution/University) Regulations, 2009 published on 18 jan 2010",,,,"Expected Source:
+1. election-of-students-union-regulations-2009.pdf",,22 May 2026,,,,https://prnt.sc/FIuPOI_4OvCK,
+TC-Q25,What are some of the key functions and procedural rules governing the conduct of meetings of the Council and the duties of its officers such as the Registrar and Inspectors?,"The question is not relevant as now the meetings of the Commission and medical advisory council are held as per NMC Act, 2019",,,,"Expected Response (Reference Answer) from NMC team is incorrect as the NMC Act 2019 inherited procedural rules governing the conduct of meetings from the from the MCI Regulations and  the procedural framework from the MCI Regulations 2000 are still active
+
+
+Expected Source: mci-regulations-2000.pdf
+
+The chatbot completely fails to use the expected source document (mci-regulations-2000.md). Instead, it bases its entire response on a single page of Complete-Act-1.pdf (the Indian Medical Council Act 1956 itself), providing only vague, high-level bullet points about the Council's power to make regulations — rather than the actual detailed regulations contained in the expected document.
+
+",,22 May 2026,,,,https://prnt.sc/ZKHVxvEzZBau,
+TC-Q26,"How long is the term of office for a member of the Postgraduate Medical Education Committee, and under what condition might that term end sooner?","The question is not relevant as now the committee is replaced by boards(i.e.PGMEB) as per NMC Act, 2019",,,,,,22 May 2026,,Fixed,,https://prnt.sc/ZKHVxvEzZBau,
+TC-Q27,"What are the primary goals and key curriculum principles outlined in this Regulations, and how do these regulations guide the training objectives for an MBBS graduate in India?","1-the question should be reframed to graduate medical education regulation, and then the answer would be as per GMER-23 published on 2nd June 2023",,,,"Excessive scope creep: The answer pulls from 7+ different documents (CBME NEW FILE, MSR 2020, Module-8, Public notices, etc.). The core answer should come primarily from GMER-23 published on 2nd June 2023
+
+| D-Q20-01 | Minor | Omission — Incomplete List | Functional roles of the IMG listed (4 roles) | CBME NEW FILE.md Page 5 defines **6** functional roles: (a) Clinician, (b) Leader/member, (c) Communicator, (d) Lifelong learner, **(e) Professional committed to excellence, ethical, responsive, accountable to patients/community/profession**, **(f) Critical thinker demonstrating problem-solving skills** | Roles (e) and (f) are omitted without indication; the list is presented as complete |
+
+
+| ""CBME Curriculum, Family Adoption Program, and admission guidelines for disability category students are applicable to all MBBS admissions from academic year 2023-24"" | One.md Page 2 (12 June 2023 circular) — matches ✅; however, this circular was WITHDRAWN on 23 June 2023 (One.md Page 1). Substance confirmed by CBME NEW FILE.md (dated 1 Aug 2023) ✅ | ✅ Substantively accurate; ⚠️ source (One.pdf Page 2) is a withdrawn circular |
+",,22 May 2026,,,,,
+TC-Q28,"What procedures must medical colleges and competent authorities follow to submit lists of admitted students, and what are the consequences if students are found to have been admitted in excess of the sanctioned intake capacity?",GMER-23 published on 2nd June 2023,,,,"The three divergences:
+
+Aspect	GMER-23 (UG) Reg 16	PGMER 2023 (PG) Reg 4.5
+First violation amount	₹1 crore or full course fee, whichever higher	Flat ₹1 crore only (no ""or course fee"" qualifier)
+Second violation tier	₹2 crore or double course fee, whichever higher	Does not exist — only one financial tier
+Barring period	From the next academic year	For minimum two academic years from the next academic year
+The chatbot's Overview presents the 3-tier UG structure (₹1 crore → ₹2 crore → barred) jointly sourced to both 246254.pdf (Page 8) and PGMER 2023.pdf (Page 32), implying PGMER 2023 has an identical framework — but PGMER 2023 has only a single flat financial penalty and a longer minimum ban period.",,22 May 2026,,,,,
+TC-Q29,"What procedures and requirements are laid down for the election of members to the Medical Council of India, including eligibility to vote, nomination process, and conduct of polling?","The Medical council of India is now superceeded by NMC via NMC act, so this question is not relevant.",,,,,,22 May 2026,,,,https://prnt.sc/VW0aOe03uOOG,
+TC-Q30,"What are the main purposes, and how does it regulate the conferment of medical degrees and the use of medical titles in India?","The Indian Medical Degrees Act, 1916 was repealed by the Repealing and Amending Act,2016, so this question is not relevant",,,,,,22 May 2026,,,,https://prnt.sc/_cqi2RGig1T-,
+TC-Q31,"What are the staff requirements for Establishment of New Medical Institutions or Starting of New Medical Courses.
+",As per UG-MSR 2023 (Page 41)(18-8-2023.pdf) and page 2 of Amendment Notification_02-07-2025.pdf,,,,"**Weaknesses:**
+- **D-Q24-01 (Major) — Amendment citation with pre-amendment content:** The Overview cites Amendment Notification_02-07-2025.md as a primary source, yet the body reproduces the old Clause 4 text that this amendment explicitly replaces. The amendment substitutes the old provision (15%, Anatomy/Physiology/Biochemistry only, Teacher Eligibility Qualification Regulations) with a new provision (30%, Anatomy/Physiology/Biochemistry/Microbiology/Pharmacology, Medical Institutions (Qualifications of Faculty) Regulations). All three sub-elements of Clause 4 — the percentage, the department list, and the qualification reference — are wrong.
+Source: UG-MSR 2023 (Page 41)(18-8-2023.pdf) and page 2 of Amendment Notification_02-07-2025.pdf
+
+
+- **D-Q24-02 (Minor) — ""Unit basis"" clinical department composition unsupported in 2023 MSR:** The specific ""each unit having a Professor/Associate Professor, one Assistant Professor, and one senior resident"" formula is not found in UG-MSR 2023's Schedule II. The 2023 MSR uses intake-scaled tabular requirements; the ""unit"" terminology appears to originate from the 2020 MSR. Citing the 2020 MSR alongside the 2023 MSR without distinguishing currency creates a mixed-era picture.
+Source: Medical_College_MSR_regulations_2020.pdf Page 68 Point 3
+
+- **Quantitative faculty tables absent:** The substantive core of Schedule II is the department-by-department, designation-by-designation faculty count table (Pages 42–48 of UG-MSR 2023), covering 50/100/150/200/250-seat intake levels. This is what an institution actually uses to determine ""how many Professors/Associate Professors/Assistant Professors do I need?"" — and it is entirely absent from the response.",,22 May 2026,,"Overview
+
+As per the UG-MSR 2023 (Guidelines under Regulation 10 of the Establishment of New Medical Institutions, Starting of New Medical Courses, Increase of Seats for Existing Courses & Assessment and Rating Regulations, 2023), as amended by the Amendment Notification dated 02-07-2025, medical colleges must maintain faculty across all required departments with specific designations (Professor, Associate Professor, Assistant Professor, Senior Resident) based on the annual intake capacity.
+The staff requirements are detailed in Schedule II of UG-MSR 2023, which specifies the number of faculty positions required for each department according to the approved MBBS seat intake (50, 100, or 150 seats).
+Non-medical teachers may be appointed in the departments of Anatomy, Physiology, Biochemistry, Microbiology, and Pharmacology to the extent of 30% of the total posts in each department, subject to non-availability of medical teachers, and they must possess qualifications as per the Medical Institutions (Qualifications of Faculty) Regulations, 2025.
+Sources: Amendment Notification 02-07-2025 (Page 2), UG-MSR 2023 (Page 31), Medical Institutions (Qualifications of Faculty) Regulations 2025 (Page 22)",03-06-2026,https://prnt.sc/vSiWahP_Hxgt,
+TC-Q32,AEBAS references in MSR 2023,"Under the National Medical Commission's (NMC) UG-MSR 2023, all medical colleges must implement the Aadhaar Enabled Biometric Attendance System (AEBAS) linked to the NMC Command and Control Centre. This system mandates at least 75% attendance for faculty, residents, and staff, crucial for renewals, seat increases, and recognition. [1, 3, 8]
+Key AEBAS Requirements in MSR 2023:
+
+* Mandatory Implementation: All medical colleges must install AEBAS, including face recognition, with data linked directly to the NMC.
+* Daily Attendance Tracking: Daily attendance for faculty, residents, and supporting staff must be displayed on the college website and transmitted to the NMC.
+* Attendance Requirement: A minimum of 75% attendance of total working days (excluding vacations) is mandatory for faculty and residents.
+* Impact on Approvals: Failure to maintain mandatory AEBAS attendance can result in rejection of applications for increased seats or recognition.
+* Verification Requirement: Only staff physically present and registered on AEBAS before 10 AM (or as per guidelines) are counted during inspections. [1, 3, 8] 
+
+Note: AEBAS data for faculty is essential for the approval process for new, increasing seat capacity, and continuing recognition of undergraduate and postgraduate medical courses. [1, 3, 8] 
+
+[1] [https://www.nmc.org.in](https://www.nmc.org.in/MCIRest/open/getDocument?path=/Documents/Public/Portal/LatestNews/document%20%2876%29.pdf)
+[3] [https://www.nmc.org.in](https://www.nmc.org.in/MCIRest/open/getDocument?path=/Documents/Public/Portal/LatestNews/FAQ%20for%20MSR.pdf)
+[8] [https://www.nmc.org.in](https://www.nmc.org.in/MCIRest/open/getDocument?path=/Documents/Public/Portal/LatestNews/MARB_PublicNotice_OnlineApplications.pdf)",,,,,,22 May 2026,,,,,
+TC-Q33,Who is the Current Secretary of the National Medical Commission (NMC)?,"Dr. Raghav Langer, IAS, a 2009-batch Jammu and Kashmir cadre officer, is the current Secretary of the National Medical Commission (NMC), appointed to the post in March 2025. He serves as the administrative head, with his tenure officially extended until at least October 2026",,,,,,22 May 2026,,,,,
+TC-Q34,"What is the current application fee for the inclusion of an additional medical qualification?
+","Expected source:
+1. page 5 of https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/PublicNotice_inclusionofPGqualification_20-12-24withSecycovering1_1_25.pdf
+2. page 6 of Regonition regulation.pdf",,,,"- **D-Q27-01 (Major) — PG-only scope:** The Recognition Regulation fee provision (Sec 7) applies identically to UG, PG, and super-specialty institutions (all INR 2,50,000 per qualification); the chatbot's exclusive reliance on PGMEB's operational circular limits the answer to PG, leaving UG colleges (applying to UGMEB) and super-specialty institutions unaddressed. The foreign authority fee ($10,000 per qualification) is also absent.
+- **D-Q27-02 (Major) — Recognition Regulation not cited as source:** Despite being the designated primary source with the codified fee text (Sec 7), Regonition regulation.md is acknowledged in the body but excluded from the Sources list. The response therefore has no regulatory citation — only operational circulars — providing a weaker evidential foundation than the parent regulation.
+- **D-Q27-03 (Minor) — Source date confusion:** ""Public Notice dt 27-09-2024"" is the covering letter date. The actual public notice (F.No. N-P016(20)/1/2024-PGMEB-NMC-Part(1)) containing the fee is dated 11 September 2024. The 27-09-2024 document is a Secretary-level forwarding communication, not a public notice itself.
+- **D-Q27-04 (Minor) — ""Non-negotiable"" editorial addition:** The source establishes the fee as mandatory (applications will not be entertained without it) but does not characterize the fee quantum as ""non-negotiable."" This adds unverified language to an otherwise accurate statement.
+
+
+
+Draft Document: https://www.nmc.org.in/MCIRest/open/getDocument?path=/Documents/Public/Portal/LatestNews/Notification%20of%20draft%20amendment.pdf
+
+Expected source:
+1. https://dev-govai-cdn.myscheme.in/nmc-dev/scraped_data/whats_new/PublicNotice_inclusionofPGqualification_20-12-24withSecycovering1_1_25.pdf
+2. page 6 of Regonition regulation.pdf",,22 May 2026,,,,https://prnt.sc/LKBww16rQhgv,
